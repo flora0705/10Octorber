@@ -1,0 +1,10 @@
+x=range(10)
+print(x)
+range(0,10)
+print(type(x))
+print(list(range(10)))
+print(list(range(1,11)))
+print(list(range(0,30,5)))
+print(list(range(0,10,3)))
+print(list(range(-1,-10,-3)))
+
